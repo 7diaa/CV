@@ -1,0 +1,29 @@
+- [ ] Phase 1: Plan website structure and gather assets
+  - [x] Understand website sections and features
+  - [x] Research design inspiration for e-commerce sites selling coffee and honey
+  - [x] Gather relevant images for coffee and honey products
+- [x] Phase 2: Design website layout and user interface
+  - [x] Create wireframes for all main pages
+  - [x] Generate logo and visual assets
+  - [x] Gather product images
+- [x] Phase 3: Develop frontend with React framework
+  - [x] Create React app structure
+  - [x] Implement all main components (Header, Footer, HomePage, ProductsPage, etc.)
+  - [x] Add cart functionality with context
+  - [x] Test website locally
+- [x] Phase 4: Implement backend with Flask for e-commerce functionality
+  - [x] Create Flask app with database models
+  - [x] Implement API routes for products, orders, and admin
+  - [x] Add CORS support for frontend integration
+  - [x] Seed database with initial products
+  - [x] Build and integrate frontend with backend
+- [x] Phase 5: Test website functionality and deploy
+  - [x] Test cart functionality and product filtering
+  - [x] Test website locally and verify all features work
+  - [x] Deploy website to production using service deployment
+  - [x] Test deployed website functionality
+- [x] Phase 6: Deliver final website to user
+  - [x] Create comprehensive delivery document
+  - [x] Document all features and functionality
+  - [x] Provide management instructions and future roadmap
+
